@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Complete Coffee Grower's Guide</title>
+<link rel="icon" type="image" href="pics/WhatsApp Image 2026-05-08 at 18.16.07.jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --green-deep:#0d3d1f;
+  --green-mid:#1a6b36;
+  --green-bright:#2e9e52;
+  --green-light:#a8d5b5;
+  --green-pale:#e8f5ec;
+  --white:#ffffff;
+  --off:#f7faf8;
+  --text:#0a2614;
+  --text-mid:#2c5c3a;
+  --gold:#c8a84b;
+  --gold-light:#f0d78a;
+  --red:#c0392b;
+  --red-pale:#fdf0ee;
+  --blue:#1a5276;
+  --blue-pale:#eaf3fb;
+  --amber:#d35400;
+  --amber-pale:#fef5ec;
+  --font:'Montserrat',sans-serif;
+}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font);background:var(--off);color:var(--text);line-height:1.7;}
+
+/* ── COVER PAGE ── */
+#cover{
+  min-height:100vh;
+  background:linear-gradient(155deg,var(--green-deep) 0%,#0f4a24 50%,#1a6b36 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:60px 5vw;position:relative;overflow:hidden;
+}
+.cover-ring{
+  position:absolute;border-radius:50%;border:1px solid rgba(200,168,75,0.15);
+}
+.cover-ring:nth-child(1){width:700px;height:700px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.cover-ring:nth-child(2){width:500px;height:500px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.cover-ring:nth-child(3){width:320px;height:320px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.cover-icon{font-size:5rem;margin-bottom:24px;animation:floatUD 5s ease-in-out infinite;}
+@keyframes floatUD{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+.cover-eyebrow{
+  font-size:0.68rem;font-weight:800;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--gold-light);margin-bottom:18px;
+}
+.cover-title{
+  font-size:clamp(2.2rem,6vw,4.5rem);font-weight:900;color:#fff;
+  line-height:1.05;letter-spacing:-0.02em;margin-bottom:16px;
+}
+.cover-title em{font-style:italic;color:var(--gold-light);}
+.cover-subtitle{
+  font-size:1rem;color:rgba(255,255,255,0.7);font-weight:400;
+  max-width:540px;margin:0 auto 40px;
+}
+.cover-topics{
+  display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-bottom:48px;
+}
+.cover-topic{
+  background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);
+  color:#fff;padding:8px 20px;border-radius:30px;font-size:0.75rem;
+  font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+}
+.cover-topic:nth-child(1){border-color:rgba(192,57,43,0.5);background:rgba(192,57,43,0.15);}
+.cover-topic:nth-child(2){border-color:rgba(26,82,118,0.5);background:rgba(26,82,118,0.15);}
+.cover-topic:nth-child(3){border-color:rgba(200,168,75,0.5);background:rgba(200,168,75,0.15);}
+.cover-btn{
+  background:var(--gold);color:var(--green-deep);
+  padding:14px 36px;border-radius:40px;font-family:var(--font);
+  font-weight:800;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;
+  text-decoration:none;transition:all 0.25s;display:inline-block;
+}
+.cover-btn:hover{background:var(--gold-light);transform:translateY(-2px);}
+.cover-meta{
+  position:absolute;bottom:30px;left:0;right:0;
+  display:flex;justify-content:center;gap:40px;
+}
+.cover-meta-item{color:rgba(255,255,255,0.45);font-size:0.7rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;}
+
+/* ── TABLE OF CONTENTS ── */
+#toc{background:var(--white);padding:80px 5vw;}
+.toc-inner{max-width:860px;margin:0 auto;}
+.page-label{
+  font-size:0.65rem;font-weight:800;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--green-bright);margin-bottom:12px;display:flex;align-items:center;gap:10px;
+}
+.page-label::after{content:'';flex:0 0 36px;height:2px;background:var(--green-bright);}
+.page-title{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:var(--green-deep);letter-spacing:-0.02em;margin-bottom:10px;}
+.page-sub{font-size:0.95rem;color:var(--text-mid);margin-bottom:40px;}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:4px;}
+.toc-item a{
+  display:flex;align-items:center;gap:16px;padding:16px 20px;
+  border-radius:12px;text-decoration:none;transition:all 0.2s;
+  border:1px solid transparent;
+}
+.toc-item a:hover{background:var(--green-pale);border-color:var(--green-light);transform:translateX(4px);}
+.toc-num{
+  width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:0.72rem;font-weight:800;flex-shrink:0;
+}
+.toc-icon{font-size:1.3rem;flex-shrink:0;}
+.toc-text{flex:1;}
+.toc-chapter{font-size:0.95rem;font-weight:800;color:var(--green-deep);display:block;}
+.toc-desc{font-size:0.78rem;color:var(--text-mid);font-weight:400;}
+.toc-arrow{color:var(--green-bright);font-size:1rem;flex-shrink:0;}
+.toc-item:nth-child(1) .toc-num{background:var(--red-pale);color:var(--red);}
+.toc-item:nth-child(2) .toc-num{background:var(--blue-pale);color:var(--blue);}
+.toc-item:nth-child(3) .toc-num{background:var(--amber-pale);color:var(--amber);}
+
+/* ── CHAPTER WRAPPER ── */
+.chapter{padding:80px 5vw 100px;max-width:1100px;margin:0 auto;}
+.chapter-header{
+  border-radius:20px;padding:54px 48px;margin-bottom:54px;
+  position:relative;overflow:hidden;
+}
+.ch-header-pattern{
+  position:absolute;right:-40px;top:-40px;
+  width:260px;height:260px;border-radius:50%;opacity:0.12;
+}
+.chapter-num{
+  font-size:0.65rem;font-weight:800;letter-spacing:0.22em;text-transform:uppercase;
+  margin-bottom:12px;display:flex;align-items:center;gap:10px;
+}
+.chapter-num::after{content:'';flex:0 0 36px;height:2px;}
+.chapter-h{font-size:clamp(1.9rem,4vw,3rem);font-weight:900;line-height:1.1;letter-spacing:-0.02em;margin-bottom:14px;}
+.chapter-intro{font-size:1rem;font-weight:400;line-height:1.75;max-width:680px;opacity:0.85;}
+
+/* Chapter 1 – Pest Control */
+#pest .chapter-header{background:linear-gradient(135deg,#c0392b,#96281b);}
+#pest .chapter-header *{color:#fff;}
+#pest .chapter-num::after{background:rgba(255,255,255,0.5);}
+#pest .ch-header-pattern{background:#fff;}
+
+/* Chapter 2 – Weather */
+#weather .chapter-header{background:linear-gradient(135deg,#1a5276,#0d3d6b);}
+#weather .chapter-header *{color:#fff;}
+#weather .chapter-num::after{background:rgba(255,255,255,0.5);}
+#weather .ch-header-pattern{background:#fff;}
+
+/* Chapter 3 – Processing & Market */
+#market .chapter-header{background:linear-gradient(135deg,#d35400,#a04000);}
+#market .chapter-header *{color:#fff;}
+#market .chapter-num::after{background:rgba(255,255,255,0.5);}
+#market .ch-header-pattern{background:#fff;}
+
+/* ── CONTENT BLOCKS ── */
+.section-h2{
+  font-size:1.5rem;font-weight:800;color:var(--green-deep);
+  margin:48px 0 16px;letter-spacing:-0.01em;
+}
+.section-h3{
+  font-size:1.1rem;font-weight:700;color:var(--green-mid);
+  margin:32px 0 10px;
+}
+.prose{font-size:0.95rem;font-weight:400;line-height:1.8;color:var(--text-mid);margin-bottom:18px;}
+.prose strong{color:var(--text);font-weight:700;}
+
+/* Info box */
+.info-box{
+  border-radius:14px;padding:24px 28px;margin:28px 0;
+  border-left:4px solid;
+}
+.info-box.red{background:var(--red-pale);border-color:var(--red);}
+.info-box.blue{background:var(--blue-pale);border-color:var(--blue);}
+.info-box.gold{background:var(--amber-pale);border-color:var(--amber);}
+.info-box.green{background:var(--green-pale);border-color:var(--green-bright);}
+.info-box-title{font-size:0.72rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:8px;}
+.info-box.red .info-box-title{color:var(--red);}
+.info-box.blue .info-box-title{color:var(--blue);}
+.info-box.gold .info-box-title{color:var(--amber);}
+.info-box.green .info-box-title{color:var(--green-mid);}
+.info-box p{font-size:0.9rem;line-height:1.7;color:var(--text-mid);}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin:28px 0;}
+.card{
+  background:var(--white);border-radius:16px;padding:28px 24px;
+  border:1px solid var(--green-light);transition:all 0.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(13,61,31,0.09);}
+.card-icon{font-size:2rem;margin-bottom:12px;display:block;}
+.card-title{font-size:0.95rem;font-weight:800;color:var(--green-deep);margin-bottom:8px;}
+.card-text{font-size:0.83rem;color:var(--text-mid);line-height:1.65;}
+
+/* Table */
+.tbl-wrap{overflow-x:auto;margin:28px 0;border-radius:14px;border:1px solid var(--green-light);}
+table{width:100%;border-collapse:collapse;font-size:0.85rem;font-family:var(--font);}
+thead tr{background:var(--green-deep);color:#fff;}
+thead th{padding:14px 18px;text-align:left;font-weight:700;font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;}
+tbody tr{border-bottom:1px solid var(--green-pale);}
+tbody tr:last-child{border-bottom:none;}
+tbody tr:nth-child(even){background:var(--off);}
+tbody td{padding:12px 18px;color:var(--text-mid);vertical-align:top;}
+tbody td strong{color:var(--text);font-weight:700;}
+.badge{
+  display:inline-block;padding:3px 10px;border-radius:20px;
+  font-size:0.65rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;
+}
+.badge-red{background:var(--red-pale);color:var(--red);}
+.badge-amber{background:var(--amber-pale);color:var(--amber);}
+.badge-green{background:var(--green-pale);color:var(--green-mid);}
+
+/* Price chart (CSS bars) */
+.price-chart{margin:28px 0;}
+.price-chart-title{font-size:0.72rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-mid);margin-bottom:16px;}
+.price-row{display:flex;align-items:center;gap:14px;margin-bottom:10px;}
+.price-label{font-size:0.78rem;font-weight:700;color:var(--text);width:110px;flex-shrink:0;}
+.price-bar-wrap{flex:1;background:var(--green-pale);border-radius:8px;overflow:hidden;height:28px;}
+.price-bar{
+  height:100%;border-radius:8px;display:flex;align-items:center;
+  padding-left:12px;font-size:0.72rem;font-weight:800;color:#fff;
+  transition:width 1.2s cubic-bezier(0.4,0,0.2,1);
+}
+.price-val{font-size:0.78rem;font-weight:800;color:var(--text);width:80px;flex-shrink:0;text-align:right;}
+
+/* Timeline */
+.timeline{margin:28px 0;padding-left:20px;border-left:2px solid var(--green-light);}
+.tl-item{position:relative;padding:0 0 28px 28px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-dot{
+  position:absolute;left:-27px;top:4px;
+  width:16px;height:16px;border-radius:50%;
+  border:2px solid var(--white);
+  background:var(--green-mid);
+}
+.tl-month{font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--green-bright);margin-bottom:4px;}
+.tl-text{font-size:0.88rem;color:var(--text-mid);line-height:1.65;}
+
+/* Callout quote */
+.callout{
+  background:var(--green-deep);border-radius:16px;
+  padding:36px 40px;margin:36px 0;position:relative;overflow:hidden;
+}
+.callout::before{
+  content:'"';position:absolute;top:-10px;left:20px;
+  font-size:10rem;font-weight:900;color:rgba(255,255,255,0.05);
+  line-height:1;font-style:italic;
+}
+.callout p{font-size:1.1rem;font-style:italic;font-weight:600;color:var(--gold-light);line-height:1.65;position:relative;z-index:1;}
+.callout cite{display:block;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:12px;font-style:normal;}
+
+/* Divider */
+.ch-divider{border:none;border-top:1px solid var(--green-light);margin:48px 0;}
+
+/* ── FLOATING BACK BUTTON ── */
+#back-btn{
+  position:fixed;bottom:32px;right:32px;z-index:999;
+  background:var(--green-deep);color:#fff;
+  padding:13px 24px;border-radius:40px;
+  font-family:var(--font);font-size:0.75rem;font-weight:800;
+  letter-spacing:0.12em;text-transform:uppercase;
+  text-decoration:none;
+  box-shadow:0 8px 28px rgba(13,61,31,0.35);
+  display:flex;align-items:center;gap:8px;
+  transition:all 0.25s;
+  opacity:0;pointer-events:none;
+}
+#back-btn.visible{opacity:1;pointer-events:all;}
+#back-btn:hover{background:var(--green-mid);transform:translateY(-3px);box-shadow:0 14px 36px rgba(13,61,31,0.4);}
+#back-btn::before{content:'↑';font-size:1rem;font-weight:900;}
+
+/* ── CHAPTER NAV STRIP ── */
+.chapter-nav{
+  background:var(--green-deep);
+  padding:0 5vw;
+  display:flex;gap:0;
+  position:sticky;top:0;z-index:100;
+  overflow-x:auto;
+}
+.chapter-nav a{
+  color:rgba(255,255,255,0.6);font-size:0.7rem;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;
+  padding:16px 20px;white-space:nowrap;
+  border-bottom:3px solid transparent;transition:all 0.2s;
+}
+.chapter-nav a:hover{color:var(--gold-light);border-color:var(--gold);}
+.chapter-nav a.active{color:var(--gold-light);border-color:var(--gold);}
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px){
+  .chapter{padding:50px 5vw 70px;}
+  .chapter-header{padding:36px 28px;}
+  .cards{grid-template-columns:1fr;}
+  .cover-meta{flex-wrap:wrap;gap:16px;}
+}
+</style>
+</head>
+<body>
+
+<!-- FLOATING BACK BUTTON -->
+<a href="bubu.html" id="back-btn">Back</a>
+
+<!-- COVER -->
+<section id="cover">
+  <div class="cover-ring"></div>
+  <div class="cover-ring"></div>
+  <div class="cover-ring"></div>
+  <div class="cover-icon">☕</div>
+  <div class="cover-eyebrow">Julita Coffee Works — Field & Trade Reference</div>
+  <h1 class="cover-title">The Complete<br><em>Coffee Grower's</em><br>Guide</h1>
+  <p class="cover-subtitle">A comprehensive textbook on coffee pest management, climate and weather patterns, post-harvest processing, and navigating global market prices.</p>
+  <div class="cover-topics">
+    <span class="cover-topic">🐛 Pest Control</span>
+    <span class="cover-topic">🌦 Weather & Climate</span>
+    <span class="cover-topic">📦 Processing & Markets</span>
+  </div>
+  <a href="#toc" class="cover-btn">Open Textbook →</a>
+  <div class="cover-meta">
+    <span class="cover-meta-item">Edition 2025</span>
+    <span class="cover-meta-item">Julita Coffee Works</span>
+    <span class="cover-meta-item">Uganda · East Africa</span>
+  </div>
+</section>
+
+<!-- CHAPTER NAV -->
+<nav class="chapter-nav" id="chapnav">
+  <a href="#toc">Contents</a>
+  <a href="#pest">Chapter 1 · Pest Control</a>
+  <a href="#weather">Chapter 2 · Weather & Climate</a>
+  <a href="#market">Chapter 3 · Processing & Markets</a>
+</nav>
+
+<!-- TABLE OF CONTENTS -->
+<section id="toc">
+  <div class="toc-inner">
+    <div class="page-label">Table of Contents</div>
+    <h2 class="page-title">What's Inside</h2>
+    <p class="page-sub">Three chapters covering the full lifecycle of commercial coffee growing — from protecting your crop to getting the best price at market.</p>
+    <ul class="toc-list">
+      <li class="toc-item">
+        <a href="#pest">
+          <div class="toc-num">1</div>
+          <div class="toc-icon">🐛</div>
+          <div class="toc-text">
+            <span class="toc-chapter">Pest Control in Coffee Farming</span>
+            <span class="toc-desc">Identifying major pests, damage symptoms, IPM strategies, chemical & biological controls</span>
+          </div>
+          <span class="toc-arrow">→</span>
+        </a>
+      </li>
+      <li class="toc-item">
+        <a href="#weather">
+          <div class="toc-num">2</div>
+          <div class="toc-icon">🌦</div>
+          <div class="toc-text">
+            <span class="toc-chapter">Weather, Climate & Coffee Growing</span>
+            <span class="toc-desc">Ideal climate conditions, rainfall patterns, drought & frost management, climate change impacts</span>
+          </div>
+          <span class="toc-arrow">→</span>
+        </a>
+      </li>
+      <li class="toc-item">
+        <a href="#market">
+          <div class="toc-num">3</div>
+          <div class="toc-icon">📈</div>
+          <div class="toc-text">
+            <span class="toc-chapter">Processing Methods & Market Prices</span>
+            <span class="toc-desc">Wet, dry & honey processing; grading; global price mechanisms; export strategies</span>
+          </div>
+          <span class="toc-arrow">→</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- CHAPTER 1 – PEST CONTROL               -->
+<!-- ═══════════════════════════════════════ -->
+<div id="pest" style="background:var(--white);">
+<div class="chapter">
+
+  <div class="chapter-header">
+    <div class="ch-header-pattern"></div>
+    <div class="chapter-num">Chapter One</div>
+    <h2 class="chapter-h">Pest Control in Coffee Farming</h2>
+    <p class="chapter-intro">Coffee crops face persistent threats from insects, fungi, nematodes and birds. Understanding these threats and responding with integrated, sustainable methods is fundamental to protecting yield quality and farmer livelihoods.</p>
+  </div>
+
+  <h2 class="section-h2">1.1 Introduction to Coffee Pests</h2>
+  <p class="prose">Coffee is vulnerable to a wide range of biological threats at every stage of growth — from seedling to mature cherry. In Uganda and across East Africa, the combination of high humidity, temperatures between 18–24°C, and dense canopy cover creates ideal conditions for both pest proliferation and fungal disease. Losses from unmanaged pests can reach <strong>30–80% of total yield</strong> in severely affected farms.</p>
+  <p class="prose">Integrated Pest Management (IPM) is the globally recommended approach — combining biological, cultural, mechanical and chemical methods to keep pest populations below economically damaging thresholds while minimising environmental impact.</p>
+
+  <div class="info-box red">
+    <div class="info-box-title">⚠ Economic Threshold Principle</div>
+    <p>Not all pest presence requires intervention. Action is only required when pest populations exceed the <strong>Economic Injury Level (EIL)</strong> — the density at which crop losses exceed the cost of control. Acting too early wastes resources; acting too late causes irreversible yield loss.</p>
+  </div>
+
+  <h2 class="section-h2">1.2 Major Coffee Pests</h2>
+
+  <h3 class="section-h3">🟥 Coffee Berry Borer (CBB) — <em>Hypothenemus hampei</em></h3>
+  <p class="prose">The <strong>Coffee Berry Borer</strong> is the world's most economically destructive coffee pest, responsible for losses exceeding USD 500 million annually. The adult female bores into the coffee cherry and lays eggs in the endosperm, where larvae develop and feed, destroying the bean entirely.</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">🔍</span>
+      <div class="card-title">Identification</div>
+      <p class="card-text">Tiny black beetle (1.5–2mm). Small circular entry hole at base of cherry. Premature cherry drop. Internal tunnels visible when sliced open.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🌿</span>
+      <div class="card-title">Favourable Conditions</div>
+      <p class="card-text">Temperatures 20–30°C. Humidity above 70%. Over-ripe cherries left on the tree or ground act as breeding reservoirs.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🛡</span>
+      <div class="card-title">Control Methods</div>
+      <p class="card-text">Complete picking (no over-ripes left). Strip harvesting after season. Beauveria bassiana fungal spray. Pheromone traps. Ethanol/methanol lure traps.</p>
+    </div>
+  </div>
+
+  <h3 class="section-h3">🟠 Antestia Bug — <em>Antestiopsis orbitalis</em></h3>
+  <p class="prose">The Antestia bug is a major pest in highland Ugandan coffee, responsible for <strong>"Potato Taste Defect" (PTD)</strong> — a devastating off-flavour that can render entire lots unsaleable. The bug feeds on developing cherries, introducing bacteria that produce isopropyl methoxypyrazine compounds responsible for the raw potato smell and taste in the cup.</p>
+  <p class="prose">PTD has caused Uganda significant reputational damage in specialty markets. Control requires vigilance at cherry development stage, with populations scouted weekly during the main flowering and fruit-set periods.</p>
+
+  <h3 class="section-h3">🟡 Coffee Leaf Miner — <em>Leucoptera coffeella</em></h3>
+  <p class="prose">Larvae of this small moth mine through leaf tissue, creating pale, irregular blotches that reduce photosynthetic capacity. Heavy infestations defoliate trees and weaken their ability to carry a full cherry load the following season.</p>
+
+  <h3 class="section-h3">🟤 Root-Knot Nematode — <em>Meloidogyne spp.</em></h3>
+  <p class="prose">Soil-dwelling microscopic worms that attack root systems, forming characteristic galls. Infested trees show stunted growth, yellowing leaves and low yield that is often misdiagnosed as nutrient deficiency. Nematode damage is particularly severe in sandy soils and is worsened by continuous monocropping without rotation.</p>
+
+  <h2 class="section-h2">1.3 Pest Identification & Severity Table</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Pest</th>
+          <th>Part Attacked</th>
+          <th>Season Risk</th>
+          <th>Severity</th>
+          <th>Key Symptom</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Coffee Berry Borer</strong></td>
+          <td>Berry / Bean</td>
+          <td>Post-flowering</td>
+          <td><span class="badge badge-red">Critical</span></td>
+          <td>Bore hole at berry base</td>
+        </tr>
+        <tr>
+          <td><strong>Antestia Bug</strong></td>
+          <td>Cherry / Stem</td>
+          <td>All year (peak dry)</td>
+          <td><span class="badge badge-red">Critical</span></td>
+          <td>Potato taste defect in cup</td>
+        </tr>
+        <tr>
+          <td><strong>Leaf Miner</strong></td>
+          <td>Leaves</td>
+          <td>Dry season</td>
+          <td><span class="badge badge-amber">Moderate</span></td>
+          <td>Pale leaf blotches/mines</td>
+        </tr>
+        <tr>
+          <td><strong>Root Nematode</strong></td>
+          <td>Root system</td>
+          <td>Year-round</td>
+          <td><span class="badge badge-amber">Moderate</span></td>
+          <td>Root galls, stunted growth</td>
+        </tr>
+        <tr>
+          <td><strong>White Stem Borer</strong></td>
+          <td>Stem / Main trunk</td>
+          <td>Wet season</td>
+          <td><span class="badge badge-amber">Moderate</span></td>
+          <td>Stem sawdust frass</td>
+        </tr>
+        <tr>
+          <td><strong>Mealybugs</strong></td>
+          <td>Leaves / Stems</td>
+          <td>Dry season</td>
+          <td><span class="badge badge-green">Low–Moderate</span></td>
+          <td>White waxy colonies</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h2">1.4 Coffee Diseases</h2>
+  <p class="prose">Fungal and bacterial diseases are equally — and sometimes more — destructive than insect pests. The three most important diseases affecting Ugandan coffee are:</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">🍂</span>
+      <div class="card-title">Coffee Leaf Rust (CLR)</div>
+      <p class="card-text"><em>Hemileia vastatrix</em> — orange-yellow powdery lesions on the underside of leaves. Causes severe defoliation and yield loss. Favoured by warm, humid conditions. Manage with copper-based fungicides and resistant varieties.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">⚫</span>
+      <div class="card-title">Coffee Wilt Disease (CWD)</div>
+      <p class="card-text"><em>Gibberella xylarioides</em> — wilting and browning of leaves progressing from branch tips. Fatal to affected trees. Spread through infected pruning tools. No cure; remove and burn affected trees. Use certified disease-free seedlings.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🔵</span>
+      <div class="card-title">Brown Eye Spot</div>
+      <p class="card-text"><em>Cercospora coffeicola</em> — circular leaf spots with a brown centre and yellow halo. Common in nurseries and young plantations. Linked to nitrogen deficiency and waterlogging. Control with balanced fertilisation and improved drainage.</p>
+    </div>
+  </div>
+
+  <h2 class="section-h2">1.5 Integrated Pest Management (IPM)</h2>
+  <p class="prose">IPM is not one single technique but a decision-making framework that layers multiple strategies. The goal is to maintain pest populations below damaging levels using the least harmful interventions first.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>IPM Level</th><th>Strategy</th><th>Examples</th><th>Cost</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1st — Cultural</strong></td>
+          <td>Modify the farming environment</td>
+          <td>Complete picking, shade management, pruning, sanitation</td>
+          <td><span class="badge badge-green">Low</span></td>
+        </tr>
+        <tr>
+          <td><strong>2nd — Biological</strong></td>
+          <td>Use natural enemies</td>
+          <td><em>Beauveria bassiana</em>, predatory wasps, birds</td>
+          <td><span class="badge badge-green">Low–Med</span></td>
+        </tr>
+        <tr>
+          <td><strong>3rd — Mechanical</strong></td>
+          <td>Physical trapping/barriers</td>
+          <td>Pheromone traps, sticky traps, banding</td>
+          <td><span class="badge badge-amber">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>4th — Chemical</strong></td>
+          <td>Targeted pesticide use</td>
+          <td>Endosulfan (CBB), Chlorpyrifos, Copper fungicides</td>
+          <td><span class="badge badge-red">High + Risk</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <p>A healthy, well-nourished coffee tree with good canopy management is the first and best line of defence against pests and diseases. Prevention always costs less than cure.</p>
+    <cite>— Agronomist's Principle, Uganda Coffee Development Authority</cite>
+  </div>
+
+  <h2 class="section-h2">1.6 Seasonal Pest Calendar</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#e74c3c;"></div>
+      <div class="tl-month">Jan – Feb · Short Dry Season</div>
+      <p class="tl-text">Monitor Antestia bug populations. Apply pheromone traps for CBB. Conduct pruning and remove suckers to improve airflow.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#2e9e52;"></div>
+      <div class="tl-month">Mar – May · Long Rains</div>
+      <p class="tl-text">High Leaf Rust and Brown Eye Spot risk. Apply preventive copper fungicide sprays. Scout for White Stem Borer activity. Establish shade cover.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#f39c12;"></div>
+      <div class="tl-month">Jun – Aug · Main Dry Season</div>
+      <p class="tl-text">Peak CBB activity as cherries develop. Deploy lure traps at 25 per hectare. Begin <em>Beauveria bassiana</em> spray applications. Monitor mealybugs.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#1a5276;"></div>
+      <div class="tl-month">Sep – Nov · Short Rains / Harvest</div>
+      <p class="tl-text">Intensive harvesting — ensure zero over-ripe cherries remain on trees (CBB reservoir). Clean up ground cherries. Post-harvest sanitation of pulping stations.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#8e44ad;"></div>
+      <div class="tl-month">Dec · Dry Recovery</div>
+      <p class="tl-text">Strip-pick remaining cherries. Apply nitrogen fertiliser. Survey for nematode symptoms; collect soil samples if tree stress is evident.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- CHAPTER 2 – WEATHER & CLIMATE          -->
+<!-- ═══════════════════════════════════════ -->
+<div id="weather" style="background:var(--off);">
+<div class="chapter">
+
+  <div class="chapter-header">
+    <div class="ch-header-pattern"></div>
+    <div class="chapter-num">Chapter Two</div>
+    <h2 class="chapter-h">Weather, Climate & Coffee Growing</h2>
+    <p class="chapter-intro">Coffee is extraordinarily sensitive to climate. Temperature swings of just 2–3°C, erratic rainfall, or unexpected frost events can devastate an entire crop. Understanding and adapting to climate is not optional — it is survival.</p>
+  </div>
+
+  <h2 class="section-h2">2.1 The Ideal Climate for Coffee</h2>
+  <p class="prose">Coffee thrives in the <strong>"Bean Belt"</strong> — the equatorial band between the Tropics of Cancer and Capricorn. Uganda lies directly on the equator, giving it exceptional natural conditions for both Arabica (grown in highland areas at 1,200–2,300m) and Robusta (grown in lowland areas at 900–1,200m).</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">🌡</span>
+      <div class="card-title">Temperature</div>
+      <p class="card-text"><strong>Arabica:</strong> 18–24°C optimal. Sensitive to frost (&lt;0°C) and heat stress (&gt;30°C). Temperature above 34°C causes flower abortion.<br><br><strong>Robusta:</strong> 22–28°C optimal. More heat tolerant than Arabica.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🌧</span>
+      <div class="card-title">Rainfall</div>
+      <p class="card-text">1,500–2,500mm per year, well-distributed. A 2–3 month dry period is needed to trigger uniform flowering. Waterlogging causes root rot and oxygen stress.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">⛰</span>
+      <div class="card-title">Altitude</div>
+      <p class="card-text">Higher altitudes = slower cherry maturation = greater complexity and acidity. Mt. Elgon (1,800–2,200m) produces Uganda's highest-scoring specialty Arabica.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">☀️</span>
+      <div class="card-title">Sunshine & Shade</div>
+      <p class="card-text">Coffee needs partial shade (30–40% canopy cover) to prevent leaf scorch. Full sun is tolerated by modern high-yield varieties with adequate water and nutrients.</p>
+    </div>
+  </div>
+
+  <h2 class="section-h2">2.2 Uganda's Seasonal Weather Patterns</h2>
+  <p class="prose">Uganda's bimodal rainfall regime — two rainy seasons and two dry periods per year — is fundamental to coffee farming decisions. Understanding these seasons allows farmers to plan planting, fertilisation, pest control and harvesting with precision.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Season</th><th>Months</th><th>Rainfall</th><th>Temperature</th><th>Key Coffee Activity</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Long Rains</strong></td>
+          <td>Mar – May</td>
+          <td>300–450mm</td>
+          <td>20–24°C</td>
+          <td>Flowering, vegetative growth, fungal disease risk</td>
+        </tr>
+        <tr>
+          <td><strong>Long Dry</strong></td>
+          <td>Jun – Aug</td>
+          <td>&lt;80mm</td>
+          <td>24–30°C</td>
+          <td>Cherry development, CBB peak, water stress management</td>
+        </tr>
+        <tr>
+          <td><strong>Short Rains</strong></td>
+          <td>Sep – Nov</td>
+          <td>200–350mm</td>
+          <td>20–23°C</td>
+          <td>Main harvest for Arabica; cherry fill and quality development</td>
+        </tr>
+        <tr>
+          <td><strong>Short Dry</strong></td>
+          <td>Dec – Feb</td>
+          <td>50–120mm</td>
+          <td>22–28°C</td>
+          <td>Robusta harvest; pruning; soil preparation</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h2">2.3 Rainfall and Flowering</h2>
+  <p class="prose">Coffee flowering is triggered by a <strong>dry-wet transition</strong> — trees require 2–3 months of dry conditions followed by a significant rainfall event (≥20mm in one day) to initiate synchronised flowering. This "flower trigger" is critical for uniform cherry development, which in turn enables efficient harvesting and consistent quality.</p>
+
+  <div class="info-box blue">
+    <div class="info-box-title">🌸 Flowering Trigger Requirement</div>
+    <p>In years when rainfall is erratic and the dry-wet transition is poorly defined, staggered flowering produces cherries at multiple stages of maturity on the same tree. This forces repeated selective picking passes and reduces processing efficiency by up to <strong>40%</strong>.</p>
+  </div>
+
+  <h2 class="section-h2">2.4 Drought Stress Management</h2>
+  <p class="prose">Prolonged dry spells — increasingly common with climate change — can cause significant physiological stress in coffee trees. Symptoms progress in stages, and understanding each helps farmers intervene at the right time.</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#f39c12;"></div>
+      <div class="tl-month">Stage 1 · Mild Stress (0–14 days without rain)</div>
+      <p class="tl-text">Leaf edges curl inward to reduce transpiration. No permanent damage. Mulching and shade help. Monitor soil moisture daily.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#e67e22;"></div>
+      <div class="tl-month">Stage 2 · Moderate Stress (14–28 days)</div>
+      <p class="tl-text">Leaves turn yellow-brown. Premature cherry drop. Apply supplemental irrigation if available — 20–25 litres per tree per week minimum. Reduce nitrogen application.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#e74c3c;"></div>
+      <div class="tl-month">Stage 3 · Severe Stress (&gt;28 days)</div>
+      <p class="tl-text">Defoliation, dieback and potential tree death. Emergency irrigation critical. Remove heavily stressed branches. Apply diluted foliar feed after rain returns.</p>
+    </div>
+  </div>
+
+  <h2 class="section-h2">2.5 Altitude and Coffee Quality</h2>
+  <p class="prose">As altitude increases, temperatures drop and the coffee cherry develops more slowly, allowing for the accumulation of more complex sugars, organic acids and aromatic compounds. This is why <strong>high-altitude Ugandan Arabica</strong> from Mt. Elgon scores significantly higher on specialty cupping tables than lowland-grown coffee.</p>
+
+  <div class="price-chart">
+    <div class="price-chart-title">Average Cupping Score vs. Growing Altitude (Uganda Arabica)</div>
+    <div class="price-row">
+      <div class="price-label">900–1,100m</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:62%;background:#a8d5b5;">62 pts</div></div>
+      <div class="price-val">62 / 100</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">1,100–1,400m</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:74%;background:#2e9e52;">74 pts</div></div>
+      <div class="price-val">74 / 100</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">1,400–1,700m</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:82%;background:#1a6b36;">82 pts</div></div>
+      <div class="price-val">82 / 100</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">1,700–2,200m</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:88%;background:#0d3d1f;">88 pts</div></div>
+      <div class="price-val">88 / 100</div>
+    </div>
+  </div>
+
+  <h2 class="section-h2">2.6 Climate Change & Coffee Farming</h2>
+  <p class="prose">Climate change is one of the most serious long-term threats to Uganda's coffee sector. Projections by the CGIAR Research Program on Climate Change indicate that by 2050, <strong>up to 60% of current Arabica-growing areas in East Africa</strong> may become unsuitable due to rising temperatures and shifting rainfall patterns.</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">🌡</span>
+      <div class="card-title">Rising Temperatures</div>
+      <p class="card-text">Mean temperatures in Uganda have increased by ~1.3°C since 1960. At current trajectories, optimal Arabica zones will shift to higher altitudes, reducing suitable land area significantly.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🌩</span>
+      <div class="card-title">Erratic Rainfall</div>
+      <p class="card-text">More extreme rainfall events interspersed with longer dry spells disrupts the synchronised flowering cycle critical for uniform quality. Soil erosion risk increases dramatically.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🌱</span>
+      <div class="card-title">Adaptation Strategies</div>
+      <p class="card-text">Introduce drought-tolerant varieties (e.g. KR1 Robusta, CIFC hybrids). Plant shade trees (Grevillea, Calliandra). Rainwater harvesting. Diversify altitude range across farm portfolio.</p>
+    </div>
+  </div>
+
+  <div class="info-box green">
+    <div class="info-box-title">✅ Best Practice: Agroforestry</div>
+    <p>Integrating shade trees into coffee farms reduces daily temperature extremes by up to <strong>3°C</strong>, improves soil moisture retention, increases biodiversity, and provides additional income from timber and fruit trees — making the farm more resilient to climate shocks.</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- CHAPTER 3 – PROCESSING & MARKET PRICES -->
+<!-- ═══════════════════════════════════════ -->
+<div id="market" style="background:var(--white);">
+<div class="chapter">
+
+  <div class="chapter-header">
+    <div class="ch-header-pattern"></div>
+    <div class="chapter-num">Chapter Three</div>
+    <h2 class="chapter-h">Processing Methods & Market Prices</h2>
+    <p class="chapter-intro">What happens to the coffee cherry after picking determines as much as 50% of the final cup quality. Equally, understanding global price mechanisms is essential for every farmer and exporter seeking fair returns.</p>
+  </div>
+
+  <h2 class="section-h2">3.1 Overview of Coffee Processing</h2>
+  <p class="prose">Coffee processing is the transformation of the freshly picked cherry into a storable green bean ready for export or roasting. The primary methods are <strong>Wet (Washed)</strong>, <strong>Dry (Natural)</strong>, and <strong>Honey</strong> processing. Each method produces distinctly different flavour profiles and requires different infrastructure, water access, and skill levels.</p>
+
+  <div class="info-box gold">
+    <div class="info-box-title">⏱ The 12-Hour Rule</div>
+    <p>Freshly picked cherries must begin processing within <strong>12 hours</strong> of harvest to prevent fermentation defects. Delays cause over-fermentation, producing sour, rotten or alcoholic off-flavours that permanently degrade cup quality and price at market.</p>
+  </div>
+
+  <h2 class="section-h2">3.2 Wet (Washed) Processing</h2>
+  <p class="prose">The most common method in Uganda, wet processing removes the fruit skin and mucilage using water and mechanical pulpers, then ferments the beans for 24–72 hours to break down remaining mucilage before washing and drying. Properly executed, it produces <strong>clean, bright, acidic coffees</strong> with excellent clarity of origin character — ideal for specialty markets.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Step</th><th>Process</th><th>Duration</th><th>Key Risk</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Cherry sorting &amp; floating</td><td>1–2 hrs</td><td>Under-ripes reduce quality</td></tr>
+        <tr><td>2</td><td>Pulping (skin removal)</td><td>2–4 hrs</td><td>Pulper damage to beans</td></tr>
+        <tr><td>3</td><td>Fermentation in tanks</td><td>24–72 hrs</td><td>Over-fermentation defect</td></tr>
+        <tr><td>4</td><td>Washing with clean water</td><td>2–4 hrs</td><td>Insufficient washing</td></tr>
+        <tr><td>5</td><td>Raised-bed sun drying</td><td>10–21 days</td><td>Rain damage / uneven drying</td></tr>
+        <tr><td>6</td><td>Milling (parchment removal)</td><td>1 day</td><td>Mechanical heat damage</td></tr>
+        <tr><td>7</td><td>Grading &amp; export preparation</td><td>2–3 days</td><td>Impurities in lot</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h2">3.3 Dry (Natural) Processing</h2>
+  <p class="prose">In dry processing, whole cherries are dried on raised beds or patios for 3–6 weeks without removing the fruit skin. The bean absorbs fruit sugars during drying, producing <strong>heavy body, fruity and wine-like flavours</strong> characteristic of Ethiopian naturals and increasingly popular Uganda naturals. This method requires no water but demands meticulous turning and monitoring to prevent mould and fermentation defects.</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">✅</span>
+      <div class="card-title">Advantages</div>
+      <p class="card-text">No water required (critical in dry areas). Lower equipment cost. Unique fruity flavour profiles commanding premium prices in specialty markets. Higher total dissolved solids in cup.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">⚠️</span>
+      <div class="card-title">Challenges</div>
+      <p class="card-text">Requires large, dry, clean drying space. High risk of mould if improperly managed. Longer drying time. Inconsistency is common among inexperienced processors.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">☀️</span>
+      <div class="card-title">Drying Requirements</div>
+      <p class="card-text">Raised mesh beds preferred over bare ground. Cherries turned every 2–3 hours during first week. Final moisture target: 11–12%. Cover during rain and overnight.</p>
+    </div>
+  </div>
+
+  <h2 class="section-h2">3.4 Honey Processing</h2>
+  <p class="prose">Honey processing is a hybrid method — the cherry skin is removed by pulping, but varying amounts of mucilage (the sticky, sweet "honey") are left on the bean during drying. Named by colour based on mucilage amount retained: <strong>Yellow Honey</strong> (20–50% mucilage), <strong>Red Honey</strong> (50–75%), and <strong>Black Honey</strong> (75–100%).</p>
+  <p class="prose">The result sits between washed and natural in flavour — combining the clarity of washed processing with some of the body and sweetness of naturals. This method is gaining popularity among Uganda's specialty producers targeting European and North American specialty buyers.</p>
+
+  <hr class="ch-divider"/>
+
+  <h2 class="section-h2">3.5 Coffee Grading Standards</h2>
+  <p class="prose">Before export, Ugandan coffee must meet grading standards set by the <strong>Uganda Coffee Development Authority (UCDA)</strong> and international buyers. Grading classifies beans by size, defect count, moisture content, and cup score.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Grade</th><th>Screen Size</th><th>Max Defects (per 300g)</th><th>Min Cup Score</th><th>Market</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Specialty (AA)</strong></td>
+          <td>≥ Screen 18</td>
+          <td>0–5</td>
+          <td>80+</td>
+          <td><span class="badge badge-green">Premium Specialty</span></td>
+        </tr>
+        <tr>
+          <td><strong>Grade 1 (A)</strong></td>
+          <td>Screen 15–17</td>
+          <td>6–11</td>
+          <td>75–79</td>
+          <td><span class="badge badge-green">Export Quality</span></td>
+        </tr>
+        <tr>
+          <td><strong>Grade 2 (B)</strong></td>
+          <td>Screen 12–14</td>
+          <td>12–25</td>
+          <td>70–74</td>
+          <td><span class="badge badge-amber">Commercial Export</span></td>
+        </tr>
+        <tr>
+          <td><strong>Grade 3 (C)</strong></td>
+          <td>Screen 10–11</td>
+          <td>26–50</td>
+          <td>&lt;70</td>
+          <td><span class="badge badge-amber">Local/Blend</span></td>
+        </tr>
+        <tr>
+          <td><strong>Off-Grade</strong></td>
+          <td>Below Screen 10</td>
+          <td>&gt;50</td>
+          <td>Fail</td>
+          <td><span class="badge badge-red">Rejected</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h2">3.6 How Coffee Prices Work</h2>
+  <p class="prose">Coffee prices are determined at two levels: the <strong>New York "C" Price</strong> (for Arabica) and the <strong>London LIFFE Robusta Price</strong> — both traded on commodity futures exchanges. These become the global "floor price," to which differentials are added or subtracted based on origin, grade, processing method and market demand.</p>
+
+  <div class="info-box blue">
+    <div class="info-box-title">📊 Price Formula for Exporters</div>
+    <p><strong>FOB Price = Exchange Futures Price + Origin Differential + Quality Premium</strong><br><br>
+    A Uganda AA specialty washed Arabica may trade at <em>New York C + $0.40/lb differential + $0.20/lb quality premium</em>, resulting in a significant premium over the commodity floor price. Building quality and relationships is therefore directly profitable.</p>
+  </div>
+
+  <h2 class="section-h2">3.7 Current & Historical Market Prices</h2>
+  <p class="prose">Coffee prices are highly volatile, influenced by weather events in Brazil and Vietnam (the world's two largest producers), geopolitical shocks, currency movements and speculative trading. The following chart shows indicative price ranges for Uganda export grades.</p>
+
+  <div class="price-chart">
+    <div class="price-chart-title">Indicative Uganda Export Prices — USD per 60kg bag (2025)</div>
+    <div class="price-row">
+      <div class="price-label">AA Specialty</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:88%;background:#0d3d1f;">$310–$380</div></div>
+      <div class="price-val">$310–380</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">Grade A Washed</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:74%;background:#1a6b36;">$240–$290</div></div>
+      <div class="price-val">$240–290</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">Grade B Washed</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:58%;background:#2e9e52;">$190–$230</div></div>
+      <div class="price-val">$190–230</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">Robusta Screen 15</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:46%;background:#c8a84b;">$155–$185</div></div>
+      <div class="price-val">$155–185</div>
+    </div>
+    <div class="price-row">
+      <div class="price-label">Robusta FAQ</div>
+      <div class="price-bar-wrap"><div class="price-bar" style="width:34%;background:#a07828;">$115–$145</div></div>
+      <div class="price-val">$115–145</div>
+    </div>
+  </div>
+
+  <h2 class="section-h2">3.8 Factors That Raise or Lower Farm-Gate Price</h2>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">📈</span>
+      <div class="card-title">Price Raisers</div>
+      <p class="card-text">Consistent quality and grading. Specialty cup score ≥80. Direct trade / long-term buyer relationships. Certified organic or Fairtrade. Processing innovation (natural, honey). Traceability documentation.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📉</span>
+      <div class="card-title">Price Reducers</div>
+      <p class="card-text">High defect counts. Potato taste defect (PTD). Mixed/unstaged harvest. Incorrect moisture content (&lt;9% or &gt;13%). Unknown origin / no traceability. Urgency selling at season end.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🌍</span>
+      <div class="card-title">Global Price Drivers</div>
+      <p class="card-text">Brazil drought / frost events. Vietnam Robusta surplus. US Dollar strength. Speculative futures positions. Logistics costs and port delays. Consumer demand trends (e.g. RTD coffee growth).</p>
+    </div>
+  </div>
+
+  <h2 class="section-h2">3.9 Export Strategy for Ugandan Farmers</h2>
+  <p class="prose">The difference between commodity and specialty prices in coffee can be <strong>100–200% premium</strong> for the same volume. The pathway to premium prices is not mysterious — it requires consistent quality, good relationships, and documentation. Here is the recommended pathway:</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#2e9e52;"></div>
+      <div class="tl-month">Step 1 · Achieve Consistent Quality</div>
+      <p class="tl-text">Focus on selective picking, proper processing and grading. Aim for a cup score of 80+ on the SCA scale. Work with a Q-Grader to identify and fix defects.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#1a6b36;"></div>
+      <div class="tl-month">Step 2 · Obtain Certification</div>
+      <p class="tl-text">Fairtrade, Rainforest Alliance or Organic certification opens access to premium-paying European and US buyers and provides price floors that cushion commodity volatility.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#0d3d1f;"></div>
+      <div class="tl-month">Step 3 · Build Direct Trade Relationships</div>
+      <p class="tl-text">Attend trade shows (World of Coffee, SCA Expo). Register on platforms like Algrano or Cropster Trace. Send samples proactively to specialty roasters. Direct trade can yield 30–80% more than auction prices.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot" style="background:#c8a84b;"></div>
+      <div class="tl-month">Step 4 · Invest in Traceability</div>
+      <p class="tl-text">Buyers increasingly require lot-level traceability — knowing exactly which farmers, altitude and processing station produced each bag. This transparency commands premium pricing and builds brand equity over time.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p>The most valuable thing a Ugandan coffee farmer can do is understand that quality is not just agronomic — it is a commercial strategy. Every defect prevented is money earned. Every point gained on a cupping score is a higher price at export.</p>
+    <cite>— Julita Coffee Works · Export Strategy 2025</cite>
+  </div>
+
+  <h2 class="section-h2">3.10 Summary: The Quality–Price Relationship</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Quality Level</th><th>Cup Score</th><th>Processing</th><th>Est. Price Premium</th><th>Target Market</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Specialty Lot</strong></td>
+          <td>86–92</td>
+          <td>Washed / Honey</td>
+          <td><span class="badge badge-green">+80–160%</span></td>
+          <td>Direct Trade Roasters</td>
+        </tr>
+        <tr>
+          <td><strong>High Grade</strong></td>
+          <td>82–85</td>
+          <td>Washed</td>
+          <td><span class="badge badge-green">+40–80%</span></td>
+          <td>Specialty Importers</td>
+        </tr>
+        <tr>
+          <td><strong>Fine Commercial</strong></td>
+          <td>78–81</td>
+          <td>Washed</td>
+          <td><span class="badge badge-amber">+10–40%</span></td>
+          <td>Blenders / Roasters</td>
+        </tr>
+        <tr>
+          <td><strong>Commercial</strong></td>
+          <td>&lt;78</td>
+          <td>Any</td>
+          <td><span class="badge badge-red">Commodity Floor</span></td>
+          <td>Commodity Traders</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</div>
+
+<!-- END MATTER -->
+<div style="background:var(--green-deep);padding:60px 5vw;text-align:center;">
+  <div style="font-size:3rem;margin-bottom:16px;">☕</div>
+  <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:12px;">End of Textbook</div>
+  <h2 style="font-size:clamp(1.5rem,3vw,2.4rem);font-weight:900;color:#fff;letter-spacing:-0.02em;margin-bottom:14px;">The Complete Coffee Grower's Guide</h2>
+  <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;max-width:500px;margin:0 auto 32px;">Published by Julita Coffee Works · Uganda · Edition 2025. For training, field use and export preparation.</p>
+  <a href="#cover" style="background:var(--gold);color:var(--green-deep);padding:13px 32px;border-radius:40px;font-family:var(--font);font-weight:800;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;display:inline-block;transition:all 0.25s;">↑ Back to Cover</a>
+</div>
+
+<script>
+// Back button visibility
+const backBtn = document.getElementById('back-btn');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 400) {
+    backBtn.classList.add('visible');
+  } else {
+    backBtn.classList.remove('visible');
+  }
+});
+
+// Active chapter nav
+const chapLinks = document.querySelectorAll('.chapter-nav a');
+const chapSections = ['toc','pest','weather','market'];
+window.addEventListener('scroll', () => {
+  let current = 'toc';
+  chapSections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && window.scrollY >= el.offsetTop - 80) current = id;
+  });
+  chapLinks.forEach(a => {
+    const href = a.getAttribute('href').replace('#','');
+    a.classList.toggle('active', href === current);
+  });
+});
+
+// Animate price bars on scroll
+const bars = document.querySelectorAll('.price-bar');
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const target = entry.target;
+      const w = target.style.width;
+      target.style.width = '0%';
+      setTimeout(() => { target.style.width = w; }, 100);
+      barObserver.unobserve(target);
+    }
+  });
+}, { threshold: 0.3 });
+bars.forEach(b => barObserver.observe(b));
+
+// Scroll reveal cards
+const cards = document.querySelectorAll('.card, .toc-item, .vm-card');
+const cardObserver = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      e.target.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+      cardObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+cards.forEach((c, i) => {
+  c.style.opacity = '0';
+  c.style.transform = 'translateY(24px)';
+  c.style.transitionDelay = (i % 4) * 80 + 'ms';
+  cardObserver.observe(c);
+});
+</script>
+</body>
+</html>

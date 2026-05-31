@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Complete Guide to Soil Preparation — Julita Coffee Works</title>
+<title>Julita Coffee Works Limited</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gd:#0d2118;--gn:#1b3f2d;--gm:#2d6a4f;--gf:#40916c;--gl:#74c69d;--gp:#d8f3dc;
+  --gold:#c9a84c;--gold2:#e8c96a;--white:#fff;--body:#f5f9f6;
+  --text:#1a2a1a;--sub:#3d5c48;
+  --sans:'Montserrat',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--body);color:var(--text);line-height:1.7}
+
+/* ── PROGRESS BAR ── */
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(to right,var(--gold),var(--gold2));z-index:9999;width:0%;transition:width .1s linear}
+
+/* ── NAVBAR ── */
+.book-nav{
+  position:fixed;top:3px;left:0;right:0;z-index:1000;
+  background:rgba(27,63,45,.97);backdrop-filter:blur(20px);
+  padding:.7rem 5%;display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid rgba(201,168,76,.15);
+  box-shadow:0 4px 30px rgba(0,0,0,.25);
+}
+.nav-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.nav-logo-circle{width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(201,168,76,.5);display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:900;color:var(--gold)}
+.nav-logo-text{font-size:.7rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
+.nav-logo-text span{color:var(--gold);display:block;font-size:.52rem;letter-spacing:3px;font-weight:500}
+.nav-right{display:flex;align-items:center;gap:1.2rem}
+.nav-tag{font-size:.58rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);font-weight:600}
+.nav-toc-btn{
+  padding:.4rem 1rem;border:1px solid rgba(201,168,76,.3);border-radius:20px;
+  color:var(--gold);font-size:.6rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  background:rgba(201,168,76,.07);cursor:pointer;transition:all .3s;
+}
+.nav-toc-btn:hover{background:var(--gold);color:var(--gd)}
+
+/* ── COVER ── */
+.cover{
+  min-height:100vh;
+  background:linear-gradient(160deg,var(--gd) 0%,var(--gn) 50%,#0a2a1a 100%);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;padding:6rem 5% 4rem;
+  text-align:center;
+}
+.cover::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(64,145,108,.18) 0%,transparent 70%);
+}
+.cover-rings{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.c-ring{position:absolute;border-radius:50%;border:1px solid rgba(201,168,76,.05);top:50%;left:50%;transform:translate(-50%,-50%)}
+.c-ring:nth-child(1){width:400px;height:400px}
+.c-ring:nth-child(2){width:650px;height:650px}
+.c-ring:nth-child(3){width:900px;height:900px}
+.cover-content{position:relative;z-index:2;max-width:780px}
+.cover-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.58rem;font-weight:700;letter-spacing:4px;text-transform:uppercase;
+  padding:.35rem 1.1rem;border:1px solid rgba(201,168,76,.3);border-radius:30px;
+  color:var(--gold);margin-bottom:2rem;background:rgba(201,168,76,.07);
+}
+.cover-title{
+  font-size:clamp(2.4rem,6vw,5rem);font-weight:900;color:#fff;
+  line-height:1;letter-spacing:-2px;margin-bottom:1rem;
+}
+.cover-title em{color:var(--gold);font-style:italic;display:block}
+.cover-sub{
+  font-size:clamp(.9rem,1.8vw,1.15rem);color:rgba(255,255,255,.55);
+  line-height:1.9;font-weight:300;max-width:560px;margin:0 auto 2.5rem;
+}
+.cover-meta{
+  display:flex;align-items:center;justify-content:center;gap:2.5rem;
+  flex-wrap:wrap;margin-bottom:3rem;
+}
+.meta-item{text-align:center}
+.meta-num{font-size:1.6rem;font-weight:900;color:var(--gold);line-height:1}
+.meta-label{font-size:.55rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.35);font-weight:600;margin-top:.2rem}
+.cover-cta{
+  display:inline-flex;align-items:center;gap:.6rem;
+  padding:.9rem 2.4rem;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));
+  color:var(--gd);border-radius:4px;font-weight:800;
+  font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  text-decoration:none;transition:transform .3s,box-shadow .3s;
+}
+.cover-cta:hover{transform:translateY(-3px);box-shadow:0 14px 35px rgba(201,168,76,.4)}
+.cover-img{
+  position:absolute;inset:0;
+  background:url('https://images.unsplash.com/photo-1611845993027-5f7f7ed28e8f?w=1200&q=60') center/cover no-repeat;
+  opacity:.07;z-index:0;
+}
+
+/* ── TABLE OF CONTENTS ── */
+.toc-overlay{
+  position:fixed;inset:0;z-index:2000;
+  background:rgba(6,15,9,.95);backdrop-filter:blur(20px);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .4s;
+}
+.toc-overlay.open{opacity:1;pointer-events:all}
+.toc-box{
+  background:var(--gn);border:1px solid rgba(201,168,76,.15);
+  border-radius:16px;padding:2.5rem;max-width:600px;width:90%;
+  max-height:85vh;overflow-y:auto;position:relative;
+  box-shadow:0 40px 80px rgba(0,0,0,.6);
+}
+.toc-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.toc-title{font-size:1.1rem;font-weight:900;color:#fff;letter-spacing:-.3px}
+.toc-close{
+  width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);
+  border:none;color:#fff;cursor:pointer;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;transition:background .3s;
+}
+.toc-close:hover{background:rgba(201,168,76,.2)}
+.toc-list{list-style:none}
+.toc-item{border-bottom:1px solid rgba(255,255,255,.06);transition:background .3s}
+.toc-item:last-child{border-bottom:none}
+.toc-link{
+  display:flex;align-items:center;gap:1rem;
+  padding:.9rem .5rem;text-decoration:none;
+  transition:all .3s;border-radius:8px;
+}
+.toc-link:hover{background:rgba(201,168,76,.08);padding-left:1rem}
+.toc-num{
+  width:28px;height:28px;border-radius:50%;
+  background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.58rem;font-weight:800;color:var(--gold);flex-shrink:0;
+}
+.toc-text{font-size:.82rem;font-weight:600;color:rgba(255,255,255,.8)}
+.toc-link:hover .toc-text{color:var(--gold)}
+
+/* ── CHAPTER LAYOUT ── */
+.chapter{padding:5rem 5%;max-width:1100px;margin:0 auto}
+.chapter+.chapter{padding-top:0}
+
+/* Chapter opener */
+.ch-opener{
+  display:flex;align-items:flex-start;gap:2rem;
+  margin-bottom:3rem;padding:3rem;
+  background:var(--gn);border-radius:16px;
+  border-left:4px solid var(--gold);
+  position:relative;overflow:hidden;
+}
+.ch-opener::after{
+  content:'';position:absolute;bottom:-30px;right:-30px;
+  width:150px;height:150px;border-radius:50%;
+  background:rgba(201,168,76,.05);
+}
+.ch-num{
+  font-size:4rem;font-weight:900;color:rgba(201,168,76,.2);
+  line-height:1;flex-shrink:0;letter-spacing:-3px;
+}
+.ch-intro{}
+.ch-label{font-size:.55rem;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.ch-title{font-size:clamp(1.4rem,3vw,2.2rem);font-weight:900;color:#fff;line-height:1.1;margin-bottom:.8rem;letter-spacing:-.4px}
+.ch-desc{font-size:.88rem;color:rgba(255,255,255,.55);line-height:1.8}
+
+/* ── STEP CARD ── */
+.step{
+  display:grid;grid-template-columns:auto 1fr;
+  gap:1.5rem;align-items:start;
+  margin-bottom:2.5rem;
+  background:var(--white);
+  border-radius:12px;
+  padding:1.8rem;
+  border:1px solid rgba(45,106,79,.1);
+  box-shadow:0 2px 16px rgba(26,61,43,.06);
+  transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s;
+  opacity:0;transform:translateY(24px);
+}
+.step.visible{opacity:1;transform:translateY(0)}
+.step:hover{transform:translateY(-6px);box-shadow:0 16px 45px rgba(26,61,43,.13)}
+.step-badge{
+  width:48px;height:48px;border-radius:12px;
+  background:linear-gradient(135deg,var(--gn),var(--gm));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;flex-shrink:0;
+  box-shadow:0 6px 16px rgba(27,63,45,.3);
+}
+.step-content{}
+.step-num{font-size:.54rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gf);margin-bottom:.3rem}
+.step-title{font-size:1.02rem;font-weight:800;color:var(--text);margin-bottom:.5rem;letter-spacing:-.2px}
+.step-body{font-size:.86rem;color:var(--sub);line-height:1.85}
+.step-body p+p{margin-top:.7rem}
+
+/* ── FULL BLEED IMAGE ── */
+.full-img{
+  width:100%;border-radius:16px;overflow:hidden;
+  margin:2.5rem 0;position:relative;
+  box-shadow:0 20px 60px rgba(26,61,43,.18);
+}
+.full-img img{width:100%;height:340px;object-fit:cover;display:block}
+.full-img .img-cap{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(to top,rgba(13,33,24,.9),transparent);
+  padding:1.5rem 1.5rem .9rem;
+  font-size:.68rem;font-weight:600;color:rgba(255,255,255,.7);
+  letter-spacing:1px;
+}
+
+/* ── SPLIT IMAGE+TEXT ── */
+.split-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;
+  align-items:center;margin:2.5rem 0;
+}
+.split-row.rev .split-img{order:-1}
+.split-img{border-radius:12px;overflow:hidden;box-shadow:0 16px 45px rgba(26,61,43,.14)}
+.split-img img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .5s}
+.split-img:hover img{transform:scale(1.04)}
+
+/* ── TIP BOX ── */
+.tip{
+  background:linear-gradient(135deg,rgba(27,63,45,.08),rgba(64,145,108,.05));
+  border:1px solid rgba(45,106,79,.2);border-left:4px solid var(--gf);
+  border-radius:0 10px 10px 0;padding:1.2rem 1.4rem;
+  margin:1.5rem 0;display:flex;gap:.8rem;align-items:flex-start;
+}
+.tip-icon{font-size:1.2rem;flex-shrink:0;margin-top:.1rem}
+.tip-body{font-size:.84rem;color:var(--sub);line-height:1.8}
+.tip-body strong{color:var(--gm);display:block;margin-bottom:.2rem;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+
+/* ── WARNING BOX ── */
+.warn{
+  background:rgba(201,168,76,.06);
+  border:1px solid rgba(201,168,76,.25);border-left:4px solid var(--gold);
+  border-radius:0 10px 10px 0;padding:1.2rem 1.4rem;
+  margin:1.5rem 0;display:flex;gap:.8rem;align-items:flex-start;
+}
+.warn-body{font-size:.84rem;color:var(--sub);line-height:1.8}
+.warn-body strong{color:#a07000;display:block;margin-bottom:.2rem;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+
+/* ── PH TABLE ── */
+.ph-table{width:100%;border-collapse:collapse;margin:1.5rem 0;border-radius:10px;overflow:hidden;font-size:.82rem}
+.ph-table th{background:var(--gn);color:#fff;padding:.8rem 1rem;text-align:left;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.ph-table td{padding:.75rem 1rem;border-bottom:1px solid rgba(45,106,79,.1);color:var(--sub)}
+.ph-table tr:last-child td{border-bottom:none}
+.ph-table tr:nth-child(even) td{background:rgba(45,106,79,.04)}
+.badge-good{background:var(--gp);color:var(--gm);padding:.15rem .6rem;border-radius:20px;font-size:.6rem;font-weight:700}
+.badge-warn{background:#fff8e6;color:#a07000;padding:.15rem .6rem;border-radius:20px;font-size:.6rem;font-weight:700}
+.badge-bad{background:#ffeaea;color:#c0392b;padding:.15rem .6rem;border-radius:20px;font-size:.6rem;font-weight:700}
+
+/* ── NUTRIENT GRID ── */
+.nut-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.5rem 0}
+.nut-card{background:var(--white);border:1px solid rgba(45,106,79,.1);border-radius:10px;padding:1.2rem;text-align:center;box-shadow:0 2px 12px rgba(26,61,43,.06)}
+.nut-icon{font-size:1.8rem;margin-bottom:.5rem}
+.nut-name{font-size:.72rem;font-weight:800;color:var(--gn);margin-bottom:.3rem;text-transform:uppercase;letter-spacing:1px}
+.nut-desc{font-size:.72rem;color:var(--sub);line-height:1.6}
+
+/* ── CHECKLIST ── */
+.checklist{list-style:none;margin:1.2rem 0}
+.checklist li{
+  display:flex;align-items:flex-start;gap:.7rem;
+  font-size:.85rem;color:var(--sub);line-height:1.7;
+  padding:.5rem 0;border-bottom:1px solid rgba(45,106,79,.07);
+}
+.checklist li:last-child{border-bottom:none}
+.checklist li::before{
+  content:'✓';
+  width:20px;height:20px;border-radius:50%;
+  background:var(--gp);color:var(--gm);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.65rem;font-weight:900;flex-shrink:0;margin-top:.15rem;
+}
+
+/* ── SECTION DIVIDER ── */
+.sec-divider{
+  display:flex;align-items:center;gap:1rem;
+  padding:3rem 5%;max-width:1100px;margin:0 auto;
+}
+.sec-divider::before,.sec-divider::after{content:'';flex:1;height:1px;background:rgba(45,106,79,.15)}
+.sec-divider-text{font-size:.58rem;letter-spacing:4px;text-transform:uppercase;color:var(--gf);font-weight:700;white-space:nowrap}
+
+/* ── QUOTE ── */
+.blockq{
+  margin:2.5rem 0;padding:2rem 2rem 2rem 2.5rem;
+  border-left:4px solid var(--gold);
+  background:var(--gn);border-radius:0 12px 12px 0;
+  position:relative;
+}
+.blockq::before{content:'"';position:absolute;top:-.5rem;left:1rem;font-size:5rem;color:rgba(201,168,76,.15);font-style:italic;line-height:1}
+.blockq p{font-size:1.05rem;font-style:italic;color:#fff;line-height:1.8;position:relative;z-index:1}
+.blockq cite{display:block;margin-top:.7rem;font-style:normal;font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+
+/* ── FINAL CTA ── */
+.final-cta{
+  background:linear-gradient(135deg,var(--gn),var(--gd));
+  padding:5rem 5%;text-align:center;position:relative;overflow:hidden;
+}
+.final-cta::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 0%,rgba(201,168,76,.08),transparent 60%);
+}
+.final-cta-inner{position:relative;z-index:1;max-width:600px;margin:0 auto}
+.final-cta h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:#fff;margin-bottom:1rem;letter-spacing:-.4px}
+.final-cta h2 em{color:var(--gold);font-style:italic}
+.final-cta p{font-size:.92rem;color:rgba(255,255,255,.55);line-height:1.9;margin-bottom:2rem}
+.final-btn{
+  display:inline-flex;align-items:center;gap:.6rem;
+  padding:.9rem 2.4rem;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));
+  color:var(--gd);border-radius:4px;font-weight:800;
+  font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  text-decoration:none;transition:transform .3s,box-shadow .3s;
+}
+.final-btn:hover{transform:translateY(-3px);box-shadow:0 14px 35px rgba(201,168,76,.4)}
+
+/* ── FOOTER ── */
+.book-footer{
+  background:var(--gd);padding:2rem 5%;text-align:center;
+  border-top:1px solid rgba(201,168,76,.1);
+}
+.book-footer p{font-size:.72rem;color:rgba(255,255,255,.28);letter-spacing:1px}
+.book-footer span{color:var(--gold)}
+
+/* ── SCROLL REVEAL ── */
+.sr{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.sr.visible{opacity:1;transform:none}
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px){
+  .split-row{grid-template-columns:1fr}
+  .split-row.rev .split-img{order:0}
+  .nut-grid{grid-template-columns:repeat(2,1fr)}
+  .ch-opener{flex-direction:column;gap:1rem}
+  .ch-num{font-size:2.5rem}
+}
+@media(max-width:480px){
+  .nut-grid{grid-template-columns:1fr 1fr}
+  .step{grid-template-columns:1fr}
+  .cover-meta{gap:1.5rem}
+}
+
+/* ── FLOATING BACK BUTTON ── */
+.float-home{
+  position:fixed;bottom:2.2rem;left:2rem;z-index:998;
+  display:inline-flex;align-items:center;gap:.75rem;
+  padding:.7rem 1.6rem .7rem .7rem;
+  background:linear-gradient(135deg,var(--gn),var(--gm));
+  border:1.5px solid rgba(201,168,76,.35);
+  border-radius:50px;
+  text-decoration:none;
+  box-shadow:0 8px 30px rgba(0,0,0,.35),0 0 0 3px rgba(201,168,76,.08);
+  transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s,border-color .35s;
+  animation:floatPop .7s 1.2s cubic-bezier(.16,1,.3,1) both;
+}
+.float-home:hover{
+  transform:translateY(-5px);
+  box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 0 4px rgba(201,168,76,.15);
+  border-color:rgba(201,168,76,.6);
+}
+.float-home-icon{
+  width:36px;height:36px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;font-weight:900;color:var(--gd);
+  flex-shrink:0;line-height:1;
+  box-shadow:0 4px 12px rgba(201,168,76,.35);
+  transition:transform .35s cubic-bezier(.16,1,.3,1);
+}
+.float-home:hover .float-home-icon{transform:translateX(-4px)}
+.float-home-label{display:flex;flex-direction:column;gap:.18rem}
+.float-home-text{
+  font-size:.72rem;font-weight:800;letter-spacing:1.5px;
+  text-transform:uppercase;color:#fff;white-space:nowrap;line-height:1;
+}
+.float-home-sub{
+  font-size:.52rem;letter-spacing:1.5px;text-transform:uppercase;
+  color:rgba(255,255,255,.38);font-weight:500;line-height:1;
+}
+@keyframes floatPop{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:480px){
+  .float-home-sub{display:none}
+  .float-home{padding:.6rem 1.2rem .6rem .6rem;gap:.6rem}
+  .float-home-text{font-size:.65rem}
+  .float-home-icon{width:30px;height:30px;font-size:.85rem}
+}
+</style>
+</head>
+<body>
+
+<!-- Progress bar -->
+<div id="progress"></div>
+
+<!-- Navbar -->
+<nav class="book-nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-circle">JC</div>
+    <div class="nav-logo-text">Julita Coffee Works<span>Knowledge Centre</span></div>
+  </a>
+  <div class="nav-right">
+    <span class="nav-tag">Soil Guide · 2024</span>
+    <button class="nav-toc-btn" onclick="toggleTOC()">📋 Contents</button>
+  </div>
+</nav>
+
+<!-- Table of Contents Overlay -->
+<div class="toc-overlay" id="toc">
+  <div class="toc-box">
+    <div class="toc-header">
+      <div class="toc-title">📗 Table of Contents</div>
+      <button class="toc-close" onclick="toggleTOC()">✕</button>
+    </div>
+    <ul class="toc-list">
+      <li class="toc-item"><a href="#ch1" class="toc-link" onclick="toggleTOC()"><span class="toc-num">01</span><span class="toc-text">Understanding Your Soil</span></a></li>
+      <li class="toc-item"><a href="#ch2" class="toc-link" onclick="toggleTOC()"><span class="toc-num">02</span><span class="toc-text">Land Clearing & Site Assessment</span></a></li>
+      <li class="toc-item"><a href="#ch3" class="toc-link" onclick="toggleTOC()"><span class="toc-num">03</span><span class="toc-text">Soil Testing & pH Management</span></a></li>
+      <li class="toc-item"><a href="#ch4" class="toc-link" onclick="toggleTOC()"><span class="toc-num">04</span><span class="toc-text">Deep Tillage & Soil Structure</span></a></li>
+      <li class="toc-item"><a href="#ch5" class="toc-link" onclick="toggleTOC()"><span class="toc-num">05</span><span class="toc-text">Organic Matter & Composting</span></a></li>
+      <li class="toc-item"><a href="#ch6" class="toc-link" onclick="toggleTOC()"><span class="toc-num">06</span><span class="toc-text">Essential Nutrients & Fertilisation</span></a></li>
+      <li class="toc-item"><a href="#ch7" class="toc-link" onclick="toggleTOC()"><span class="toc-num">07</span><span class="toc-text">Drainage & Water Management</span></a></li>
+      <li class="toc-item"><a href="#ch8" class="toc-link" onclick="toggleTOC()"><span class="toc-num">08</span><span class="toc-text">Erosion Control & Terracing</span></a></li>
+      <li class="toc-item"><a href="#ch9" class="toc-link" onclick="toggleTOC()"><span class="toc-num">09</span><span class="toc-text">Planting Holes & Spacing</span></a></li>
+      <li class="toc-item"><a href="#ch10" class="toc-link" onclick="toggleTOC()"><span class="toc-num">10</span><span class="toc-text">Seasonal Timing & Final Checklist</span></a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══ COVER ══ -->
+<section class="cover" id="top">
+  <div class="cover-img"></div>
+  <div class="cover-rings">
+    <div class="c-ring"></div><div class="c-ring"></div><div class="c-ring"></div>
+  </div>
+  <div class="cover-content">
+    <div class="cover-badge">🌱 Julita Coffee Works · Knowledge Centre</div>
+    <h1 class="cover-title">
+      The Complete Guide to
+      <em>Soil Preparation</em>
+    </h1>
+    <p class="cover-sub">For a High-Yield Coffee Harvest Season — Everything your farm needs, from raw land to thriving plantation, step by step.</p>
+    <div class="cover-meta">
+      <div class="meta-item"><div class="meta-num">10</div><div class="meta-label">Chapters</div></div>
+      <div class="meta-item"><div class="meta-num">30+</div><div class="meta-label">Practical Steps</div></div>
+      <div class="meta-item"><div class="meta-num">20min</div><div class="meta-label">Read Time</div></div>
+      <div class="meta-item"><div class="meta-num">100%</div><div class="meta-label">Field-Tested</div></div>
+    </div>
+    <a href="#ch1" class="cover-cta">Begin Reading →</a>
+  </div>
+</section>
+
+<!-- ══ CHAPTER 1 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 01</span></div>
+<div class="chapter" id="ch1">
+  <div class="ch-opener sr">
+    <div class="ch-num">01</div>
+    <div class="ch-intro">
+      <div class="ch-label">Foundation</div>
+      <h2 class="ch-title">Understanding Your Soil</h2>
+      <p class="ch-desc">Before you plant a single seedling, you must understand the ground beneath your feet. Coffee is a perennial crop — it will live on this same soil for 20 to 30 years. Getting to know your soil is not optional; it is the single most important thing you will ever do for your harvest.</p>
+    </div>
+  </div>
+
+  <div class="full-img sr">
+    <img src="photos/WhatsApp Image 2026-05-27 at 22.29.14 (1).jpeg" alt="Rich dark soil ready for coffee farming">
+    <div class="img-cap">📍 Rich volcanic topsoil — the foundation of exceptional coffee</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🌍</div>
+    <div class="step-content">
+      <div class="step-num">Step 01</div>
+      <h3 class="step-title">Know What Coffee Needs from Soil</h3>
+      <div class="step-body">
+        <p>Coffee plants are remarkably specific about their growing environment. They thrive in well-draining, loamy soil that is rich in organic matter. The ideal texture is a balance between sandy soil (which drains quickly) and clay (which holds moisture). Too sandy and your plants starve for nutrients; too clay-heavy and roots suffocate from waterlogging.</p>
+        <p>The colour of your soil tells a story. Deep, dark brown or reddish-brown volcanic soil is the gold standard — it signals high organic matter and mineral richness. Pale or grey soil warns of poor nutrition ahead.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip sr">
+    <div class="tip-icon">💡</div>
+    <div class="tip-body"><strong>Pro Tip</strong>Grab a handful of your soil. Squeeze it. If it holds shape but crumbles when you poke it — that's ideal loamy soil. If it stays in a hard ball, it's too clay-heavy. If it falls apart immediately, it lacks organic matter.</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🔬</div>
+    <div class="step-content">
+      <div class="step-num">Step 02</div>
+      <h3 class="step-title">Understand Soil Layers (Horizons)</h3>
+      <div class="step-body">
+        <p>Dig a trench at least 60cm deep across your land. What you see in cross-section is your soil profile — and it tells you everything. The topsoil (0–30cm) should be dark and rich. The subsoil (30–60cm) should be loose enough for roots to penetrate. If you hit rock or hardpan clay at 30cm, you have a drainage problem to solve before planting anything.</p>
+        <p>Coffee roots go deep — up to 1.5 metres in well-prepared soil. A plant with deep roots survives drought, resists disease, and produces heavier cherry loads year after year.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="split-row sr">
+    <div class="split-img">
+      <img src="photos/WhatsApp Image 2026-05-27 at 22.29.14.jpeg" alt="Soil profile showing layers">
+    </div>
+    <div>
+      <h3 style="font-size:1rem;font-weight:800;color:var(--text);margin-bottom:.8rem">The Three Layers That Matter</h3>
+      <ul class="checklist">
+        <li><strong>Topsoil (0–30cm):</strong> Where most nutrients and microbial activity live. Must be dark, loose, and rich in organic matter.</li>
+        <li><strong>Subsoil (30–60cm):</strong> Provides structural support for roots. Should be free from hardpan layers or compaction.</li>
+        <li><strong>Parent material (60cm+):</strong> Volcanic origin = mineral richness. Sedimentary = may need heavy amendment.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 2 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 02</span></div>
+<div class="chapter" id="ch2">
+  <div class="ch-opener sr">
+    <div class="ch-num">02</div>
+    <div class="ch-intro">
+      <div class="ch-label">Preparation</div>
+      <h2 class="ch-title">Land Clearing & Site Assessment</h2>
+      <p class="ch-desc">You cannot plant into chaos. Proper clearing and site reading save you from years of costly problems. This chapter walks you through transforming raw land into a canvas ready for coffee.</p>
+    </div>
+  </div>
+
+  <div class="full-img sr">
+    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1100&q=70" alt="Land being cleared and prepared for planting">
+    <div class="img-cap">🌄 Land clearing done right — removing debris while preserving the topsoil</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🪓</div>
+    <div class="step-content">
+      <div class="step-num">Step 03</div>
+      <h3 class="step-title">Clear the Land — But Do It Wisely</h3>
+      <div class="step-body">
+        <p>Remove all stumps, large rocks, invasive weeds, and debris. However, resist the urge to burn everything. Burning destroys the microbial ecosystem in your topsoil — the very organisms that will feed your coffee plants for decades. Instead, chip or mulch woody material and incorporate it back into the soil as organic matter.</p>
+        <p>Preserve existing shade trees wherever possible. Coffee originated under the forest canopy — shade reduces thermal stress, suppresses weeds, and adds leaf litter that decomposes into natural fertiliser.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="warn sr">
+    <div class="tip-icon">⚠️</div>
+    <div class="warn-body"><strong>Critical Warning</strong>Never use bulldozers or heavy machinery on slopes. They compact the soil, destroy topsoil structure, and trigger erosion that will haunt you for the life of the plantation. Use manual labour or light equipment on sloped terrain.</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🧭</div>
+    <div class="step-content">
+      <div class="step-num">Step 04</div>
+      <h3 class="step-title">Read the Slope, Sun & Wind</h3>
+      <div class="step-body">
+        <p>Walk your land at dawn and at noon. Note where the sun strikes hardest, where shadows linger, where wind channels between hills. Coffee prefers eastern-facing slopes — morning sun, afternoon shade. Avoid frost pockets in valley bottoms and wind-exposed ridgelines where soil dries too fast.</p>
+        <p>Map out natural water flows. Where does rain run? Where does it pool? These observations will guide your drainage and terracing decisions in the chapters ahead.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 3 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 03</span></div>
+<div class="chapter" id="ch3">
+  <div class="ch-opener sr">
+    <div class="ch-num">03</div>
+    <div class="ch-intro">
+      <div class="ch-label">Science</div>
+      <h2 class="ch-title">Soil Testing & pH Management</h2>
+      <p class="ch-desc">This is where farming meets science. You cannot manage what you cannot measure. A proper soil test is the cheapest investment you will ever make — and it pays back a hundredfold in yield.</p>
+    </div>
+  </div>
+
+  <div class="split-row rev sr">
+    <div>
+      <div class="step" style="margin-bottom:1rem;box-shadow:none;border:none;padding:0;opacity:1;transform:none">
+        <div class="step-badge">🧪</div>
+        <div class="step-content">
+          <div class="step-num">Step 05</div>
+          <h3 class="step-title">Conduct a Comprehensive Soil Test</h3>
+          <div class="step-body">
+            <p>Collect soil samples from at least 10 different spots across your land, at 15cm and 30cm depths. Mix them together, dry the sample, and send it to your nearest agricultural testing laboratory. A good test will reveal pH level, organic matter percentage, nitrogen (N), phosphorus (P), potassium (K), calcium, magnesium, and micronutrient levels.</p>
+            <p>Do this test at least 6 weeks before you plan to start soil amendment — you need time to act on the results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="split-img">
+      <img src="https://images.unsplash.com/photo-1518021964703-4b2030f03085?w=700&q=70" alt="Soil testing in laboratory">
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">⚗️</div>
+    <div class="step-content">
+      <div class="step-num">Step 06</div>
+      <h3 class="step-title">Understand & Correct Your Soil pH</h3>
+      <div class="step-body">
+        <p>Coffee is very specific: it needs soil pH between 5.5 and 6.5 (slightly acidic). Outside this range, nutrients become chemically locked in the soil — your plants literally cannot absorb them no matter how much fertiliser you apply. Getting pH right unlocks everything else.</p>
+      </div>
+    </div>
+  </div>
+
+  <table class="ph-table sr">
+    <thead><tr><th>pH Range</th><th>Condition</th><th>Action Required</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Below 4.5</td><td>Extremely acidic — aluminium toxicity</td><td>Apply agricultural lime 3–5 tons/ha, wait 8 weeks</td><td><span class="badge-bad">Urgent Action</span></td></tr>
+      <tr><td>4.5 – 5.4</td><td>Too acidic — phosphorus lockout</td><td>Apply dolomitic lime 1–2 tons/ha</td><td><span class="badge-warn">Needs Correction</span></td></tr>
+      <tr><td>5.5 – 6.5</td><td>Ideal for coffee — all nutrients available</td><td>Maintain with organic matter</td><td><span class="badge-good">Perfect</span></td></tr>
+      <tr><td>6.6 – 7.0</td><td>Slightly alkaline — iron & manganese may lock</td><td>Apply sulphur or acidifying fertilisers</td><td><span class="badge-warn">Monitor</span></td></tr>
+      <tr><td>Above 7.0</td><td>Too alkaline — multiple deficiencies</td><td>Apply elemental sulphur, incorporate peat moss</td><td><span class="badge-bad">Serious Problem</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="tip sr">
+    <div class="tip-icon">💡</div>
+    <div class="tip-body"><strong>Remember</strong>pH correction takes time. Apply lime or sulphur at least 3 months before planting and water it in well. Retest after 6 weeks to confirm results before proceeding.</div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 4 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 04</span></div>
+<div class="chapter" id="ch4">
+  <div class="ch-opener sr">
+    <div class="ch-num">04</div>
+    <div class="ch-intro">
+      <div class="ch-label">Structure</div>
+      <h2 class="ch-title">Deep Tillage & Soil Structure</h2>
+      <p class="ch-desc">Think of tillage as opening a conversation with your soil. Done right, it creates the loose, aerated environment where roots run deep and water moves freely. Done wrong, it destroys the very structure you need.</p>
+    </div>
+  </div>
+
+  <div class="full-img sr">
+    <img src="photos/WhatsApp Image 2026-05-27 at 22.36.06.jpeg" alt="Deep tillage on coffee farm">
+    <div class="img-cap">🚜 Deep subsoil ripping — breaking hardpan to free root pathways</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">⛏️</div>
+    <div class="step-content">
+      <div class="step-num">Step 07</div>
+      <h3 class="step-title">Subsoil Ripping — Break the Hardpan</h3>
+      <div class="step-body">
+        <p>If your subsoil has a compaction layer (a hardpan), coffee roots will stop there and curl horizontally — making your plants shallow, drought-sensitive, and low-yielding. A subsoil ripper or deep plough breaks this layer to 60–90cm depth, opening pathways for roots and improving drainage dramatically.</p>
+        <p>Do this during the dry season when soil is firm. Ripping wet clay causes smearing that makes the problem worse. Follow ripping with deep incorporation of organic matter into the broken soil.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🌀</div>
+    <div class="step-content">
+      <div class="step-num">Step 08</div>
+      <h3 class="step-title">Minimum Tillage — Protect Soil Biology</h3>
+      <div class="step-body">
+        <p>After deep ripping, shift to minimum tillage philosophy. The soil is alive — billions of bacteria, fungi, earthworms, and microorganisms create the ecosystem that feeds your coffee. Every unnecessary tillage pass kills them. Use hand tools or light cultivators for surface work. Let earthworms do the deep mixing naturally.</p>
+        <p>The goal is a soil that looks like rich chocolate cake — dark, crumbly, sweet-smelling, and full of life. That smell? It's actinobacteria producing geosmin — a sign your soil biology is thriving.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="blockq sr">
+    <p>"Good soil structure cannot be created in a season. It is built over years of organic matter addition, minimal disturbance, and respect for the living ecosystem beneath your feet."</p>
+    <cite>— Field Agronomist, Julita Coffee Works Limited</cite>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 5 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 05</span></div>
+<div class="chapter" id="ch5">
+  <div class="ch-opener sr">
+    <div class="ch-num">05</div>
+    <div class="ch-intro">
+      <div class="ch-label">Nutrition</div>
+      <h2 class="ch-title">Organic Matter & Composting</h2>
+      <p class="ch-desc">Organic matter is the soul of great coffee soil. It feeds the microbes, improves structure, holds water, releases nutrients slowly, and buffers pH fluctuations. No amount of synthetic fertiliser can replicate what rich organic matter does for your soil over time.</p>
+    </div>
+  </div>
+
+  <div class="split-row sr">
+    <div class="split-img">
+      <img src="photos/WhatsApp Image 2026-05-27 at 22.39.48.jpeg" alt="Compost preparation for coffee farms">
+    </div>
+    <div>
+      <div class="step" style="margin:0;box-shadow:none;border:none;padding:0;opacity:1;transform:none">
+        <div class="step-badge">♻️</div>
+        <div class="step-content">
+          <div class="step-num">Step 09</div>
+          <h3 class="step-title">Build a Farm Composting System</h3>
+          <div class="step-body">
+            <p>Your coffee farm generates its own fertiliser — coffee pulp, husks, leaves, and cherry skins are liquid gold if composted properly. A well-managed compost pile reaches internal temperatures of 55–65°C, killing weed seeds and pathogens while transforming waste into rich humus.</p>
+            <p>Apply 2–3 tonnes of well-decomposed compost per acre at least 6 weeks before planting. Incorporate it to a depth of 20cm. Repeat annually as a top dressing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🌿</div>
+    <div class="step-content">
+      <div class="step-num">Step 10</div>
+      <h3 class="step-title">Green Manures & Cover Crops</h3>
+      <div class="step-body">
+        <p>In the months before planting, grow leguminous cover crops like Tithonia (Mexican sunflower), Calliandra, or Mucuna. These plants fix atmospheric nitrogen into the soil, suppress weeds, prevent erosion, and when chopped and incorporated, they decompose into rich organic matter. Tithonia alone can add 150–200kg of nitrogen per hectare when managed correctly.</p>
+        <p>Plant cover crops on your beds 3–4 months before coffee planting. Slash them at flowering stage (maximum nutrient content) and incorporate into the soil immediately.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip sr">
+    <div class="tip-icon">🌱</div>
+    <div class="tip-body"><strong>Target Range</strong>Aim for at least 3.5–5% organic matter content in your topsoil. Below 2% and your soil will struggle to hold nutrients or moisture. Above 5% you have exceptional soil that will produce exceptional coffee.</div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 6 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 06</span></div>
+<div class="chapter" id="ch6">
+  <div class="ch-opener sr">
+    <div class="ch-num">06</div>
+    <div class="ch-intro">
+      <div class="ch-label">Nutrients</div>
+      <h2 class="ch-title">Essential Nutrients & Fertilisation</h2>
+      <p class="ch-desc">Coffee requires 17 essential nutrients to complete its life cycle. Each one plays a specific role. Understanding them transforms fertilisation from guesswork into precision — saving money and dramatically improving yield.</p>
+    </div>
+  </div>
+
+  <div class="nut-grid sr">
+    <div class="nut-card">
+      <div class="nut-icon">🟢</div>
+      <div class="nut-name">Nitrogen (N)</div>
+      <div class="nut-desc">Drives vegetative growth, leaf production and photosynthesis. Deficiency shows as yellowing of older leaves. Apply in split doses — never all at once.</div>
+    </div>
+    <div class="nut-card">
+      <div class="nut-icon">🟠</div>
+      <div class="nut-name">Phosphorus (P)</div>
+      <div class="nut-desc">Critical for root development, flowering, and fruit set. Locked out in acidic soils — pH correction releases it. Apply as bone meal or single super phosphate at planting.</div>
+    </div>
+    <div class="nut-card">
+      <div class="nut-icon">🔵</div>
+      <div class="nut-name">Potassium (K)</div>
+      <div class="nut-desc">Regulates water use, strengthens cell walls, and improves disease resistance. Directly linked to cherry weight and bean density. Apply as muriate of potash or wood ash.</div>
+    </div>
+    <div class="nut-card">
+      <div class="nut-icon">⚪</div>
+      <div class="nut-name">Calcium (Ca)</div>
+      <div class="nut-desc">Builds strong cell walls and root tips. Deficiency causes tip dieback and poor root development. Corrected through lime application during pH adjustment.</div>
+    </div>
+    <div class="nut-card">
+      <div class="nut-icon">🟡</div>
+      <div class="nut-name">Magnesium (Mg)</div>
+      <div class="nut-desc">The central atom of chlorophyll — essential for photosynthesis. Interveinal yellowing on young leaves signals deficiency. Apply as dolomitic lime or Epsom salts.</div>
+    </div>
+    <div class="nut-card">
+      <div class="nut-icon">🟤</div>
+      <div class="nut-name">Sulphur (S)</div>
+      <div class="nut-desc">Protein synthesis and enzyme activation. Often naturally supplied but can be deficient in heavily leached soils. Apply as gypsum or sulphate-based fertilisers.</div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🧂</div>
+    <div class="step-content">
+      <div class="step-num">Step 11</div>
+      <h3 class="step-title">Fertiliser Application Timing & Method</h3>
+      <div class="step-body">
+        <p>Apply base fertilisers (P, K, Ca, Mg) before planting — incorporate them into the planting hole. Apply nitrogen in split applications: one third at planting, one third at start of rains, one third at fruit development stage. Split applications prevent leaching and nitrogen burn.</p>
+        <p>Always apply fertiliser to moist soil, never dry. Water before and after application. Never let granular fertiliser touch the plant stem — apply in a ring around the drip line of the canopy.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 7 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 07</span></div>
+<div class="chapter" id="ch7">
+  <div class="ch-opener sr">
+    <div class="ch-num">07</div>
+    <div class="ch-intro">
+      <div class="ch-label">Water</div>
+      <h2 class="ch-title">Drainage & Water Management</h2>
+      <p class="ch-desc">Coffee hates wet feet. Waterlogged soil suffocates roots, triggers root rot, and creates anaerobic conditions where harmful pathogens thrive. Yet coffee also needs consistent moisture. The balance is everything.</p>
+    </div>
+  </div>
+
+  <div class="full-img sr">
+    <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=1100&q=70" alt="Coffee farm drainage channels">
+    <div class="img-cap">💧 Well-designed drainage channels protect roots while conserving moisture</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">💧</div>
+    <div class="step-content">
+      <div class="step-num">Step 12</div>
+      <h3 class="step-title">Install Primary Drainage Channels</h3>
+      <div class="step-body">
+        <p>Before the first rains, cut main drainage channels along the contour of your land. These channels intercept runoff water and direct it safely off the field rather than letting it sheet across and erode your topsoil. Channel spacing depends on slope — steeper land needs closer-spaced channels (every 15–20 metres). Gently sloping land can space them at 30–40 metres.</p>
+        <p>Line channels with grass to prevent the channels themselves from eroding. The grass also filters sediment before water exits the field.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🌊</div>
+    <div class="step-content">
+      <div class="step-num">Step 13</div>
+      <h3 class="step-title">Improve Soil Drainage from Within</h3>
+      <div class="step-body">
+        <p>Internal drainage is managed through soil structure. Sandy amendments (perlite or coarse sand) in heavy clay areas. Deep organic matter incorporation opens soil pores. Raised beds or mounds in areas with seasonal waterlogging give root zones elevation above the water table.</p>
+        <p>The simplest drainage test: dig a 30cm hole, fill it with water, and time how long it takes to drain. Ideal drainage: 2–5 cm per hour. Less than 1cm per hour means serious drainage intervention is needed before planting.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 8 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 08</span></div>
+<div class="chapter" id="ch8">
+  <div class="ch-opener sr">
+    <div class="ch-num">08</div>
+    <div class="ch-intro">
+      <div class="ch-label">Terrain</div>
+      <h2 class="ch-title">Erosion Control & Terracing</h2>
+      <p class="ch-desc">On sloped coffee land, erosion is your biggest long-term enemy. Every rainfall event that runs off your land carries your precious topsoil with it. Terracing and erosion control are investments that pay back every single season for the lifetime of your plantation.</p>
+    </div>
+  </div>
+
+  <div class="split-row sr">
+    <div class="split-img">
+      <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=700&q=70" alt="Terraced coffee farm on hillside">
+    </div>
+    <div>
+      <div class="step" style="margin:0;box-shadow:none;border:none;padding:0;opacity:1;transform:none">
+        <div class="step-badge">🏔️</div>
+        <div class="step-content">
+          <div class="step-num">Step 14</div>
+          <h3 class="step-title">Build Contour Terraces on Slopes</h3>
+          <div class="step-body">
+            <p>On any slope greater than 5°, construct contour terraces. These level platforms cut across the slope following the natural contour lines, turning steep, erosion-prone hillsides into stable, water-retaining planting beds. Each terrace acts like a miniature dam — slowing water, allowing infiltration, and keeping your topsoil exactly where it belongs.</p>
+            <p>Mark contour lines using a simple A-frame level tool. Build terraces to be at least 1 metre wide. Face the outer edge slightly inward (reverse slope of 2–3°) to direct water toward the bank rather than off the edge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🌾</div>
+    <div class="step-content">
+      <div class="step-num">Step 15</div>
+      <h3 class="step-title">Plant Erosion-Control Vegetation</h3>
+      <div class="step-body">
+        <p>Plant Napier grass, Vetiver, or Pennisetum along terrace risers and channel banks. These deep-rooted grasses bind soil with their fibrous roots and slow runoff velocity. In as little as one growing season, a well-established grass barrier can reduce erosion by up to 90%.</p>
+        <p>Between coffee rows, maintain a permanent mulch layer of 10–15cm of organic matter — coffee husks, dried leaves, straw, or wood chips. This mulch suppresses weeds, reduces soil temperature, retains moisture, and prevents raindrop splash erosion (which is surprisingly destructive).</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 9 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 09</span></div>
+<div class="chapter" id="ch9">
+  <div class="ch-opener sr">
+    <div class="ch-num">09</div>
+    <div class="ch-intro">
+      <div class="ch-label">Planting</div>
+      <h2 class="ch-title">Planting Holes & Spacing</h2>
+      <p class="ch-desc">The planting hole is your seedling's first home. It must be prepared with the same care you'd give to building a house foundation. A poorly prepared planting hole is one of the leading causes of slow establishment, stunted growth, and disappointing yields.</p>
+    </div>
+  </div>
+
+  <div class="full-img sr">
+    <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?w=1100&q=70" alt="Coffee seedlings being planted">
+    <div class="img-cap">🌱 Perfectly prepared planting holes — the seedling's first home</div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">🕳️</div>
+    <div class="step-content">
+      <div class="step-num">Step 16</div>
+      <h3 class="step-title">Dig the Perfect Planting Hole</h3>
+      <div class="step-body">
+        <p>Dig planting holes 60cm deep × 60cm wide. This seems large but it is critical — the loosened soil in the hole gives roots the path of least resistance to establish quickly. Separate the topsoil (first 30cm) and subsoil into different piles as you dig. The topsoil goes back in first, enriched with compost.</p>
+        <p>Mix your backfill: 2 parts topsoil + 1 part compost + a handful of phosphate fertiliser (for root establishment). Allow prepared holes to rest and settle for 2–3 weeks before planting. This settling period prevents seedlings from sinking below the soil surface after rains.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">📐</div>
+    <div class="step-content">
+      <div class="step-num">Step 17</div>
+      <h3 class="step-title">Spacing for Maximum Yield</h3>
+      <div class="step-body">
+        <p>Spacing determines how many trees fit per hectare, how much light each receives, and how easily you can manage and harvest. For Arabica, the recommended spacing is 2.5m × 2.5m (1,600 plants/hectare) on flat land, or 2m × 2m (2,500 plants/hectare) for high-density planting with intensive management. For Robusta at lower elevations, 3m × 3m (1,100 plants/hectare) allows for the larger canopy spread.</p>
+        <p>Use pegs and string lines to mark positions precisely before digging. Consistent spacing improves airflow (reducing disease), simplifies harvesting, and ensures uniform fertiliser coverage.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="warn sr">
+    <div class="tip-icon">⚠️</div>
+    <div class="warn-body"><strong>Don't Plant Too Deep</strong>The collar of the coffee seedling (where stem meets root) must sit at or just above soil level. Planting too deep buries the collar and causes stem rot. Too shallow exposes roots. Get this detail exactly right.</div>
+  </div>
+</div>
+
+<!-- ══ CHAPTER 10 ══ -->
+<div class="sec-divider sr"><span class="sec-divider-text">Chapter 10</span></div>
+<div class="chapter" id="ch10">
+  <div class="ch-opener sr">
+    <div class="ch-num">10</div>
+    <div class="ch-intro">
+      <div class="ch-label">Timing</div>
+      <h2 class="ch-title">Seasonal Timing & Final Checklist</h2>
+      <p class="ch-desc">Even perfect soil preparation fails if done at the wrong time. Coffee has specific windows for every activity — work with nature's rhythms and your harvest rewards you. Fight them and the season punishes you.</p>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">📅</div>
+    <div class="step-content">
+      <div class="step-num">Step 18</div>
+      <h3 class="step-title">The Ideal Soil Preparation Calendar</h3>
+      <div class="step-body">
+        <p><strong style="color:var(--gn)">6–8 Months Before Planting:</strong> Land clearing, initial soil testing, subsoil ripping, pH correction (lime/sulphur application).</p>
+        <p><strong style="color:var(--gn)">4–6 Months Before:</strong> Plant cover crops (Tithonia, Mucuna). Begin compost pile with farm organic material.</p>
+        <p><strong style="color:var(--gn)">2–3 Months Before:</strong> Slash and incorporate cover crops. Apply compost. Construct terraces and drainage channels. Dig planting holes.</p>
+        <p><strong style="color:var(--gn)">2–4 Weeks Before:</strong> Allow planting holes to settle. Final soil retest. Apply base fertilisers into holes. Mark planting positions.</p>
+        <p><strong style="color:var(--gn)">Planting Day:</strong> Plant at start of rains. Moist soil, cloudy days preferred. Water in immediately after planting.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step sr">
+    <div class="step-badge">✅</div>
+    <div class="step-content">
+      <div class="step-num">Final Checklist</div>
+      <h3 class="step-title">Your Pre-Planting Soil Readiness Checklist</h3>
+      <div class="step-body">
+        <ul class="checklist" style="margin-top:.5rem">
+          <li>Soil pH tested and corrected to 5.5–6.5 range</li>
+          <li>Organic matter content above 3.5% (compost incorporated)</li>
+          <li>Subsoil ripped — no hardpan layer above 60cm</li>
+          <li>Cover crops slashed and incorporated</li>
+          <li>Primary drainage channels installed and grass-lined</li>
+          <li>Terraces constructed on all slopes above 5°</li>
+          <li>Planting holes dug 60×60cm, filled with enriched backfill</li>
+          <li>Holes settled for 2–3 weeks minimum</li>
+          <li>Base fertilisers (P, K, Ca, Mg) applied in holes</li>
+          <li>Spacing pegged and marked precisely</li>
+          <li>Mulch material ready for post-planting application</li>
+          <li>Planting scheduled to coincide with onset of rains</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="blockq sr">
+    <p>"The farmer who prepares the soil properly before a single seedling goes in the ground has already won half the battle. The harvest begins not at picking time, but in the months of invisible work beneath the surface."</p>
+    <cite>— Julita Coffee Works Limited · Field Agronomist Team</cite>
+  </div>
+</div>
+
+<!-- ══ FINAL CTA ══ -->
+<div class="final-cta">
+  <div class="final-cta-inner">
+    <h2>Ready to Build Your <em>Perfect Coffee Farm?</em></h2>
+    <p>Julita Coffee Works Limited partners with farmers to put this knowledge into practice — from soil testing to first harvest and beyond. Let's grow something extraordinary together.</p>
+    <a href="applicantion.html" class="final-btn">Partner With Julita →</a>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<div class="book-footer">
+  <p>© 2024 <span>Julita Coffee Works Limited</span> · Knowledge Centre · All rights reserved · <span>From Land to Legacy</span></p>
+</div>
+
+<script>
+// ── Reading progress bar
+window.addEventListener('scroll', () => {
+  const doc = document.documentElement;
+  const scrolled = doc.scrollTop;
+  const total = doc.scrollHeight - doc.clientHeight;
+  const pct = (scrolled / total) * 100;
+  document.getElementById('progress').style.width = pct + '%';
+});
+
+// ── TOC toggle
+function toggleTOC() {
+  document.getElementById('toc').classList.toggle('open');
+}
+document.getElementById('toc').addEventListener('click', function(e) {
+  if (e.target === this) toggleTOC();
+});
+
+// ── Scroll reveal
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.sr, .step, .tip, .warn, .blockq, .nut-card, .ph-table, .checklist').forEach(el => {
+  revealObs.observe(el);
+});
+
+// ── Staggered nut cards
+const nutCards = document.querySelectorAll('.nut-card');
+const nutObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const i = [...nutCards].indexOf(e.target);
+      setTimeout(() => e.target.style.opacity = '1', i * 80);
+      nutObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+nutCards.forEach(c => { c.style.opacity = '0'; c.style.transition = 'opacity .6s ease'; nutObs.observe(c); });
+</script>
+
+<!-- ══ FLOATING HOME BUTTON ══ -->
+<a href="bubu.html" class="float-home" title="Back to Home">
+  <div class="float-home-icon">&#8592;</div>
+  <div class="float-home-label">
+    <div class="float-home-text">Back</div>
+    <div class="float-home-sub">Julita Coffee Works</div>
+  </div>
+</a>
+</body>
+</html>
